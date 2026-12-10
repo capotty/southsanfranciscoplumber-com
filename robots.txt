@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://southsanfranciscoplumber.com/sitemap.xml
